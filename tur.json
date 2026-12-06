@@ -71,7 +71,50 @@
     "dis-4",
     "dis-5",
     "merdiven-1"
-   ]
+   ],
+   "bahce": {
+    "img": "img/bahce-zemin-kat.jpg?v=dbb6def7",
+    "genislik": 1200,
+    "yukseklik": 960,
+    "ad": "Bahçe",
+    "tip": "bahce",
+    "etiketler": [
+     {
+      "ad": "Bahçe",
+      "buyuk": true,
+      "yer": [
+       0.192,
+       0.235
+      ]
+     },
+     {
+      "ad": "Havuz",
+      "yer": [
+       0.268,
+       0.43
+      ]
+     },
+     {
+      "ad": "Zemin Kat",
+      "soluk": true,
+      "kat_don": true,
+      "yer": [
+       0.5468,
+       0.55
+      ]
+     }
+    ],
+    "noktalar": [
+     "bahce-giris-1",
+     "bahce-oturma-1",
+     "bahce-havuz-1",
+     "bahce-salon-1",
+     "dis-2",
+     "dis-3",
+     "dis-4",
+     "dis-5"
+    ]
+   }
   },
   {
    "id": "bodrum",
@@ -1488,6 +1531,13 @@
     "y": 0.96,
     "dis": true
    },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.588,
+    0.825
+   ],
    "pano": {
     "k2": "pano/bahce-giris-1-2k.jpg?v=dfdea357"
    }
@@ -1513,6 +1563,13 @@
     "y": 0.7514,
     "dis": true
    },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.332,
+    0.68
+   ],
    "pano": {
     "k2": "pano/bahce-oturma-1-2k.jpg?v=a304c922"
    }
@@ -1539,6 +1596,13 @@
     "y": 0.04,
     "dis": true
    },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.24,
+    0.2825
+   ],
    "pano": {
     "k2": "pano/bahce-havuz-1-2k.jpg?v=11db6d9a"
    }
@@ -1564,6 +1628,13 @@
     "y": 0.04,
     "dis": true
    },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.4883,
+    0.2817
+   ],
    "pano": {
     "k2": "pano/bahce-salon-1-2k.jpg?v=075852d9"
    }
@@ -1589,6 +1660,13 @@
     "y": 0.96,
     "dis": true
    },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.305,
+    0.8292
+   ],
    "pano": {
     "k2": "pano/dis-2-2k.jpg?v=072980db"
    }
@@ -1615,6 +1693,13 @@
     "y": 0.4804,
     "dis": true
    },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.2159,
+    0.54
+   ],
    "pano": {
     "k2": "pano/dis-3-2k.jpg?v=091ef878"
    }
@@ -1637,6 +1722,13 @@
     "y": 0.96,
     "dis": true
    },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.8434,
+    0.8272
+   ],
    "pano": {
     "k2": "pano/dis-4-2k.jpg?v=b618fd10"
    }
@@ -1660,6 +1752,13 @@
     "y": 0.04,
     "dis": true
    },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.4293,
+    0.2305
+   ],
    "pano": {
     "k2": "pano/dis-5-2k.jpg?v=d06547d8"
    }
