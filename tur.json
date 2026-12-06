@@ -20,7 +20,7 @@
    "id": "ust",
    "ad": "1. Kat",
    "plan": {
-    "img": "img/plan-ust.jpg?v=b05a3e04",
+    "img": "img/plan-ust.jpg?v=6725aaa7",
     "genislik": 1276,
     "yukseklik": 1361,
     "zemin_renk": "#a4bad8"
@@ -45,7 +45,7 @@
    "id": "zemin-kat",
    "ad": "Zemin Kat",
    "plan": {
-    "img": "img/plan-zemin-kat.jpg?v=694153ec",
+    "img": "img/plan-zemin-kat.jpg?v=570db45e",
     "genislik": 945,
     "yukseklik": 1009,
     "zemin_renk": "#a4bad8"
@@ -77,7 +77,7 @@
    "id": "bodrum",
    "ad": "−1. Kat",
    "plan": {
-    "img": "img/plan-bodrum.jpg?v=195b283c",
+    "img": "img/plan-bodrum.jpg?v=83745e5f",
     "genislik": 933,
     "yukseklik": 996,
     "zemin_renk": "#a4bad8"
