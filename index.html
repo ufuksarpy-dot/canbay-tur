@@ -1,66 +1,150 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#0b0d10">
-<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Canbay Flora – sanal tur</title>
-<meta property="og:type" content="website">
+<meta name="description" content="Canbay Flora villaları: A tipi ve B tipi sanal tur">
 <meta property="og:title" content="Canbay Flora">
-<meta property="og:description" content="Villa · 3 kat · 40 oda noktası">
-<meta property="og:image" content="https://ufuksarpy-dot.github.io/canbay-tur/img/og.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:url" content="https://ufuksarpy-dot.github.io/canbay-tur/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Villa · 3 kat · 40 oda noktası">
-<link rel="stylesheet" href="stil.css">
+<meta property="og:description" content="A tipi ve B tipi villa sanal turu">
+<meta property="og:image" content="img/og.jpg">
+<style>
+:root { color-scheme: dark; --altin: #e0b07a; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #07080a; color: #f3efe8;
+  font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-tap-highlight-color: transparent; }
+button { font: inherit; color: inherit; cursor: pointer; -webkit-touch-callout: none; user-select: none; }
+
+/* sahneler üst üste; geçiş: yumuşak solma + hafif yakınlaşma */
+.sahne { position: fixed; inset: 0; opacity: 0; transition: opacity 1.1s ease; pointer-events: none; }
+.sahne.on { opacity: 1; pointer-events: auto; }
+.sahne picture, .sahne img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+/* hafif zoom: 4 sn'de geri çekilir, sonra yaklaşır, sürekli (Ufuk 09.12: 9 sn uzun, miktar az olsun, döngü) */
+.sahne img { transform: scale(1.07); }
+.sahne.on img { animation: nefes 4s ease-in-out infinite alternate; }
+@keyframes nefes { from { transform: scale(1.07); } to { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .sahne.on img { animation: none; transform: none; } }
+.sahne::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(to top, rgba(7,8,10,.88) 0%, rgba(7,8,10,.45) 28%, rgba(7,8,10,0) 52%),
+              linear-gradient(to bottom, rgba(7,8,10,.55) 0%, rgba(7,8,10,0) 22%); }
+
+/* üst: marka */
+#ust { position: fixed; z-index: 3; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center;
+  padding: max(20px, env(safe-area-inset-top)) 28px 0; pointer-events: none; }
+#ust .marka { font-size: 12px; letter-spacing: .32em; text-transform: uppercase; }
+#ust .yapan { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: rgba(243,239,232,.7); }
+
+/* alt: seçili villanın bilgisi */
+.bilgi { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; text-align: center;
+  padding: 0 24px max(36px, calc(env(safe-area-inset-bottom) + 28px)); }
+.bilgi .ust-yazi { font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--altin); }
+.bilgi h2 { margin: 8px 0 6px; font: 400 44px/1.05 Georgia, "Times New Roman", serif; letter-spacing: .01em; }
+.bilgi .alt-yazi { font-size: 13px; letter-spacing: .06em; color: rgba(243,239,232,.78); }
+.basla { margin-top: 22px; min-height: 48px; padding: 0 34px; border-radius: 999px; border: 1px solid rgba(243,239,232,.85);
+  background: rgba(7,8,10,.15); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  font-size: 13px; letter-spacing: .2em; text-transform: uppercase; }
+.basla:hover { background: #f3efe8; color: #111; }
+.basla:active { transform: scale(.97); }
+/* "Hazırlanıyor": çerçeve ince çizgiyle dolar (--p 0..1); tur programı ve ilk panorama arkada iner */
+.basla.yukle { --p: 0; border-color: transparent; pointer-events: none;
+  background: linear-gradient(rgba(7,8,10,.35), rgba(7,8,10,.35)) padding-box,
+              conic-gradient(from -90deg, #f3efe8 calc(var(--p) * 1turn), rgba(243,239,232,.22) 0) border-box; }
+.not { margin-top: 18px; font-size: 10.5px; color: rgba(243,239,232,.45); }
+
+/* yuvarlak ok: A'da sağ kenarın ortasında (B'ye), B'de sol kenarın ortasında (A'ya) (Ufuk 09.12) */
+.ok { position: absolute; z-index: 2; top: 50%; transform: translateY(-50%); width: 56px; height: 56px; border-radius: 50%;
+  border: 1px solid rgba(243,239,232,.7); background: rgba(7,8,10,.28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  display: flex; align-items: center; justify-content: center; padding: 0; transition: background .25s; }
+.ok:hover { background: rgba(243,239,232,.2); }
+.ok svg { width: 22px; height: 22px; stroke: #f3efe8; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.ok.sol { left: max(20px, env(safe-area-inset-left)); }
+.ok.sag { right: max(20px, env(safe-area-inset-right)); }
+.ok small { position: absolute; top: 64px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 10.5px;
+  letter-spacing: .2em; text-transform: uppercase; color: rgba(243,239,232,.75); }
+
+@media (max-width: 700px) {
+  #ust { padding-left: 20px; padding-right: 20px; }
+  .bilgi h2 { font-size: 36px; }
+  .ok { width: 46px; height: 46px; }
+  .ok.sol { left: 12px; } .ok.sag { right: 12px; }
+  .ok small { display: none; }
+}
+
+</style>
 </head>
 <body>
-<canvas id="c" aria-label="360 derece oda görüntüsü"></canvas>
-<div id="halkalar"></div>
-<div id="netlik"></div>
 
-<div id="ust">
-  <div id="oda"><b id="odaAd"></b><span id="katAd"></span></div>
-  <div id="dugmeler">
-    <button id="planDugme" class="yuv" type="button" aria-label="Kat planı"><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></button>
-    <button id="menuDugme" class="yuv" type="button" aria-label="Menü"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg></button>
-  </div>
-</div>
+<div id="ust"><span class="marka">Canbay Flora</span><span class="yapan">Canbay Yapı</span></div>
 
-<div id="durum" role="status"></div>
-<div id="ipucu" hidden>Parmağını kaydır: <span>etrafa bak</span><br>Yerdeki halkaya dokun: <span>oraya yürü</span></div>
-
-<div id="alt">
-  <div id="serit">
-    <button id="katDugme" class="katd" type="button" hidden></button>
-    <div id="cipler"></div>
-  </div>
-  <div id="altsatir">
-    <span id="not">Görseller temsilidir.</span>
-    <a id="wa" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>Bilgi al</a>
-  </div>
-</div>
-<div id="katMenu" hidden></div>
-
-<div id="karartma"></div>
-<section class="panel tam" id="p-plan" aria-hidden="true"><div class="tutac"><i></i></div><div class="icerik"></div></section>
-<section class="panel" id="p-menu" aria-hidden="true"><div class="tutac"><i></i></div><div class="icerik"></div></section>
-<section class="panel" id="p-bilgi" aria-hidden="true"><div class="tutac"><i></i></div><div class="icerik"></div></section>
-<div id="bildirim" role="status"></div>
-
-<div id="acilis">
-  <picture><source media="(min-aspect-ratio: 1/1)" srcset="img/og.jpg"><img id="kapak" src="img/kapak.jpg" alt="" fetchpriority="high"></picture>
-  <div class="karart"></div>
-  <div id="logo" hidden><img id="logoImg" alt="" hidden><span id="logoAd"></span></div>
-  <div class="metin">
-    <h1 id="projeAd"></h1>
-    <div id="projeAlt"></div>
-    <button id="basla" class="buyuk" type="button">Evi gezmeye başla</button>
+<section class="sahne on" id="sA" aria-label="A tipi villa">
+  <picture><source media="(min-aspect-ratio: 1/1)" srcset="img/a-genis.jpg"><img src="img/a-dikey.jpg" alt="A tipi villa, akşamüstü"></picture>
+  <button class="ok sag" type="button" data-git="B" aria-label="B tipi villaya geç">
+    <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg><small>B tipi</small></button>
+  <div class="bilgi">
+    <div class="ust-yazi">Havuzlu villa</div>
+    <h2>A Tipi</h2>
+    <div class="alt-yazi">3 kat · 258,6 m²</div>
+    <button class="basla" type="button" data-tur="a">Tura Başla</button>
     <div class="not">Görseller temsilidir.</div>
   </div>
-</div>
-<script type="module" src="app.js"></script>
+</section>
+
+<section class="sahne" id="sB" aria-label="B tipi villa">
+  <picture><source media="(min-aspect-ratio: 1/1)" srcset="img/b-genis.jpg"><img src="img/b-dikey.jpg" alt="B tipi villa, akşamüstü"></picture>
+  <button class="ok sol" type="button" data-git="A" aria-label="A tipi villaya geç">
+    <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><small>A tipi</small></button>
+  <div class="bilgi">
+    <div class="ust-yazi">Villa</div>
+    <h2>B Tipi</h2>
+    <div class="alt-yazi">3 kat · 220,1 m²</div>
+    <button class="basla" type="button" data-tur="b">Tura Başla</button>
+    <div class="not">Görseller temsilidir.</div>
+  </div>
+</section>
+
+
+<script>
+const s = { A: document.getElementById("sA"), B: document.getElementById("sB") };
+let aktif = "A";
+function git(v) {
+  if (v === aktif) return;
+  s[aktif].classList.remove("on"); s[v].classList.add("on"); aktif = v;
+}
+document.querySelectorAll(".ok").forEach((b) => b.onclick = () => git(b.dataset.git));
+// Tura Başla: kapakta kal, tur programı + tur bilgisi + ilk panorama arkada insin (tarayıcı önbelleğine), sonra tura geç.
+// Bağlantı yavaşsa 6 sn sonra yine de geçilir; kalanı turda yüklenir.
+async function hazirla(b) {
+  const t = b.dataset.tur, git = () => { location.href = t + "/?basla"; };
+  b.classList.add("yukle"); b.textContent = "Hazırlanıyor";
+  const zaman = setTimeout(git, 6000);
+  const dosyalar = ["lib/three.module.js", "lib/three.core.js", `${t}/app.js`, `${t}/arayuz.js`, `${t}/geo.js`,
+                    `${t}/bicim.js`, `${t}/plan.js`, `${t}/stil.css`];
+  let biten = 0, toplam = dosyalar.length + 2;
+  const ilerle = () => b.style.setProperty("--p", (++biten / toplam).toFixed(3));
+  const al = (u) => fetch(u).then((r) => r.blob()).catch(() => null).finally(ilerle);
+  try {
+    const tur = await fetch(`${t}/tur.json`).then((r) => r.json()).finally(ilerle);
+    const ilk = tur.noktalar.find((n) => n.id === tur.proje.baslangic) || tur.noktalar[0];
+    await Promise.all([...dosyalar.map(al), al(`${t}/${ilk.pano.k2}`)]);
+  } catch (_) { /* yine de tura geç */ }
+  clearTimeout(zaman);
+  b.style.setProperty("--p", 1);
+  setTimeout(git, 150);
+}
+document.querySelectorAll(".basla").forEach((b) => b.onclick = () => hazirla(b));
+// geri tuşuyla kapağa dönünce düğme eski hâline gelsin
+addEventListener("pageshow", () => document.querySelectorAll(".basla").forEach((b) => {
+  b.classList.remove("yukle"); b.style.removeProperty("--p"); b.textContent = "Tura Başla"; }));
+// klavye ve parmakla kaydırma: A'dayken sola kaydır (ya da sağ ok tuşu) -> B; B'deyken sağa kaydır (sol ok) -> A
+addEventListener("keydown", (e) => { if (e.key === "ArrowRight") git("B"); if (e.key === "ArrowLeft") git("A"); });
+let x0 = null, y0 = null;
+addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+addEventListener("touchend", (e) => {
+  if (x0 == null) return;
+  const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) git(dx < 0 ? "B" : "A");
+  x0 = null;
+}, { passive: true });
+</script>
 </body>
 </html>

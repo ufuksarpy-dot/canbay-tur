@@ -1,0 +1,1895 @@
+{
+ "surum": 1,
+ "proje": {
+  "ad": "Canbay Flora",
+  "aciklama": "Villa · 3 kat · 39 oda noktası",
+  "ozet": "Villa · 3 kat · 17 oda",
+  "muteahhit": "Canbay Yapı",
+  "logo": null,
+  "telefon": null,
+  "whatsapp": null,
+  "yayin_adresi": "",
+  "kapak": {
+   "nokta": "salon-1",
+   "yaw": 0.0
+  },
+  "site": {
+   "bu": "b",
+   "kapak": "../",
+   "villalar": [
+    {
+     "id": "a",
+     "ad": "A tipi",
+     "alt": "Havuzlu · 3 kat · 258,6 m²",
+     "url": "../a/"
+    },
+    {
+     "id": "b",
+     "ad": "B tipi",
+     "alt": "3 kat · 220,1 m²",
+     "url": "../b/"
+    }
+   ],
+   "_not": "09.12 Ufuk: A + B tek site (kapak solda A, sağda B). Klasör projeler/canbay-site/yayin (a/, b/, kapak)."
+  },
+  "baslangic": "bahce-giris-1"
+ },
+ "katlar": [
+  {
+   "id": "ust",
+   "ad": "1. Kat",
+   "plan": {
+    "img": "img/plan-ust.jpg?v=d49ca95b",
+    "genislik": 1334,
+    "yukseklik": 1103,
+    "zemin_renk": "#a4bad8"
+   },
+   "m2": 62.1,
+   "noktalar": [
+    "ust/hol-1",
+    "ust/hol-2",
+    "ust/ebeveyn-1",
+    "ust/ebeveyn-2",
+    "ust/ebeveyn-3",
+    "ust/ebeveyn-4",
+    "ust/ebeveyn-banyo-1",
+    "ust/banyo-1",
+    "ust/yatak-1",
+    "ust/yatak-2",
+    "ust/giyinme-1",
+    "ust/giyinme-2"
+   ]
+  },
+  {
+   "id": "zemin-kat",
+   "ad": "Zemin Kat",
+   "plan": {
+    "img": "img/plan-zemin-kat.jpg?v=7dcdd4c3",
+    "genislik": 1052,
+    "yukseklik": 870,
+    "zemin_renk": "#a4bad8"
+   },
+   "m2": 63.5,
+   "noktalar": [
+    "giris-1",
+    "giris-2",
+    "wc-1",
+    "mutfak-1",
+    "mutfak-2",
+    "salon-1",
+    "salon-2",
+    "salon-3",
+    "salon-4",
+    "bahce-giris-1",
+    "bahce-oturma-1",
+    "bahce-salon-1",
+    "bahce-mutfak-1",
+    "bahce-kose-1",
+    "mutfak-3",
+    "dis-1",
+    "dis-2",
+    "dis-3",
+    "merdiven-1"
+   ],
+   "bahce": {
+    "img": "img/bahce-zemin-kat.jpg?v=017b5656",
+    "genislik": 1200,
+    "yukseklik": 1038,
+    "ad": "Bahçe",
+    "tip": "bahce",
+    "etiketler": [
+     {
+      "ad": "Bahçe",
+      "buyuk": true,
+      "yer": [
+       0.5946,
+       0.1937
+      ]
+     },
+     {
+      "ad": "Teras",
+      "yer": [
+       0.2486,
+       0.225
+      ]
+     },
+     {
+      "ad": "Otopark",
+      "yer": [
+       0.8405,
+       0.5312
+      ]
+     },
+     {
+      "ad": "Zemin Kat",
+      "soluk": true,
+      "kat_don": true,
+      "yer": [
+       0.427,
+       0.5938
+      ]
+     }
+    ],
+    "noktalar": [
+     "bahce-giris-1",
+     "bahce-oturma-1",
+     "bahce-salon-1",
+     "bahce-mutfak-1",
+     "bahce-kose-1",
+     "dis-1",
+     "dis-2",
+     "dis-3"
+    ]
+   }
+  },
+  {
+   "id": "bodrum",
+   "ad": "−1. Kat",
+   "plan": {
+    "img": "img/plan-bodrum.jpg?v=3753aaf8",
+    "genislik": 1061,
+    "yukseklik": 877,
+    "zemin_renk": "#a4bad8"
+   },
+   "m2": 60.6,
+   "noktalar": [
+    "bodrum/hol-1",
+    "bodrum/oyun-1",
+    "bodrum/oyun-2",
+    "bodrum/oyun-3",
+    "bodrum/oyun-4",
+    "bodrum/teknik-1",
+    "bodrum/su-deposu-1",
+    "bodrum/merdiven-1"
+   ]
+  }
+ ],
+ "odalar": [
+  {
+   "id": "ust/ebeveyn-banyo",
+   "ad": "Banyo",
+   "kat": "ust",
+   "m2": 3.66,
+   "poligon": [
+    [
+     0.9687,
+     0.7479
+    ],
+    [
+     0.9687,
+     0.945
+    ],
+    [
+     0.8403,
+     0.945
+    ],
+    [
+     0.8403,
+     0.9629
+    ],
+    [
+     0.7515,
+     0.9629
+    ],
+    [
+     0.7515,
+     0.8673
+    ],
+    [
+     0.7613,
+     0.8673
+    ],
+    [
+     0.7613,
+     0.7479
+    ]
+   ],
+   "yer": [
+    0.851,
+    0.8464
+   ]
+  },
+  {
+   "id": "ust/banyo",
+   "ad": "Banyo",
+   "kat": "ust",
+   "m2": 3.86,
+   "poligon": [
+    [
+     0.5145,
+     0.7085
+    ],
+    [
+     0.5145,
+     0.8494
+    ],
+    [
+     0.4947,
+     0.8494
+    ],
+    [
+     0.4947,
+     0.9629
+    ],
+    [
+     0.3269,
+     0.9629
+    ],
+    [
+     0.3269,
+     0.7085
+    ]
+   ],
+   "yer": [
+    0.4129,
+    0.8145
+   ]
+  },
+  {
+   "id": "ust/hol",
+   "ad": "Hol",
+   "kat": "ust",
+   "m2": 5.04,
+   "poligon": [
+    [
+     0.3269,
+     0.5533
+    ],
+    [
+     0.7416,
+     0.5533
+    ],
+    [
+     0.7416,
+     0.7026
+    ],
+    [
+     0.628,
+     0.7026
+    ],
+    [
+     0.628,
+     0.6966
+    ],
+    [
+     0.3269,
+     0.6966
+    ]
+   ],
+   "yer": [
+    0.6552,
+    0.6279
+   ]
+  },
+  {
+   "id": "ust/yatak",
+   "ad": "Yatak Odası 2",
+   "kat": "ust",
+   "m2": 9.88,
+   "poligon": [
+    [
+     0.317,
+     0.9629
+    ],
+    [
+     0.0455,
+     0.9629
+    ],
+    [
+     0.0455,
+     0.9091
+    ],
+    [
+     0.0307,
+     0.9091
+    ],
+    [
+     0.0307,
+     0.5533
+    ],
+    [
+     0.317,
+     0.5533
+    ]
+   ],
+   "yer": [
+    0.1739,
+    0.7751
+   ]
+  },
+  {
+   "id": "ust/giyinme",
+   "ad": "Yatak Odası",
+   "kat": "ust",
+   "m2": 17.58,
+   "poligon": [
+    [
+     0.4997,
+     0.5413
+    ],
+    [
+     0.0307,
+     0.5413
+    ],
+    [
+     0.0307,
+     0.2703
+    ],
+    [
+     0.0455,
+     0.2703
+    ],
+    [
+     0.0455,
+     0.1986
+    ],
+    [
+     0.0307,
+     0.1986
+    ],
+    [
+     0.0307,
+     0.0971
+    ],
+    [
+     0.4997,
+     0.0971
+    ]
+   ],
+   "yer": [
+    0.2261,
+    0.3192
+   ]
+  },
+  {
+   "id": "ust/ebeveyn",
+   "ad": "Ebeveyn Yatak Odası",
+   "kat": "ust",
+   "m2": 22.1,
+   "poligon": [
+    [
+     0.9687,
+     0.736
+    ],
+    [
+     0.7515,
+     0.736
+    ],
+    [
+     0.7515,
+     0.5413
+    ],
+    [
+     0.5688,
+     0.5413
+    ],
+    [
+     0.5688,
+     0.4697
+    ],
+    [
+     0.5293,
+     0.4697
+    ],
+    [
+     0.5293,
+     0.1986
+    ],
+    [
+     0.5145,
+     0.1986
+    ],
+    [
+     0.5145,
+     0.0553
+    ],
+    [
+     0.5491,
+     0.0553
+    ],
+    [
+     0.5491,
+     0.0374
+    ],
+    [
+     0.9242,
+     0.0374
+    ],
+    [
+     0.9242,
+     0.0553
+    ],
+    [
+     0.9687,
+     0.0553
+    ],
+    [
+     0.9687,
+     0.4458
+    ],
+    [
+     0.9539,
+     0.4458
+    ],
+    [
+     0.9539,
+     0.5294
+    ],
+    [
+     0.9687,
+     0.5294
+    ]
+   ],
+   "yer": [
+    0.7605,
+    0.2994
+   ]
+  },
+  {
+   "id": "merdiven-bosluk",
+   "ad": "Merdiven Boşluğu",
+   "kat": "zemin-kat",
+   "m2": 1.24,
+   "poligon": [
+    [
+     0.6283,
+     0.7021
+    ],
+    [
+     0.7368,
+     0.7021
+    ],
+    [
+     0.7368,
+     0.8369
+    ],
+    [
+     0.6283,
+     0.8369
+    ]
+   ],
+   "yer": [
+    0.6825,
+    0.7695
+   ]
+  },
+  {
+   "id": "wc",
+   "ad": "Misafir WC",
+   "kat": "zemin-kat",
+   "m2": 2.38,
+   "poligon": [
+    [
+     0.9687,
+     0.9443
+    ],
+    [
+     0.8503,
+     0.9443
+    ],
+    [
+     0.8503,
+     0.7081
+    ],
+    [
+     0.9687,
+     0.7081
+    ]
+   ],
+   "yer": [
+    0.9095,
+    0.8656
+   ]
+  },
+  {
+   "id": "merdiven",
+   "ad": "Merdiven",
+   "kat": "zemin-kat",
+   "m2": 5.84,
+   "poligon": [
+    [
+     0.8404,
+     0.9622
+    ],
+    [
+     0.5246,
+     0.9622
+    ],
+    [
+     0.5246,
+     0.6961
+    ],
+    [
+     0.6283,
+     0.6961
+    ],
+    [
+     0.6283,
+     0.8369
+    ],
+    [
+     0.7368,
+     0.8369
+    ],
+    [
+     0.7368,
+     0.6961
+    ],
+    [
+     0.8404,
+     0.6961
+    ]
+   ],
+   "yer": [
+    0.5904,
+    0.8957
+   ]
+  },
+  {
+   "id": "giris",
+   "ad": "Giriş",
+   "kat": "zemin-kat",
+   "m2": 7.2,
+   "poligon": [
+    [
+     0.9539,
+     0.4575
+    ],
+    [
+     0.9539,
+     0.5291
+    ],
+    [
+     0.9687,
+     0.5291
+    ],
+    [
+     0.9687,
+     0.6961
+    ],
+    [
+     0.7368,
+     0.6961
+    ],
+    [
+     0.7368,
+     0.7021
+    ],
+    [
+     0.6283,
+     0.7021
+    ],
+    [
+     0.6283,
+     0.6961
+    ],
+    [
+     0.5246,
+     0.6961
+    ],
+    [
+     0.5246,
+     0.5291
+    ],
+    [
+     0.8059,
+     0.5291
+    ],
+    [
+     0.8059,
+     0.4575
+    ]
+   ],
+   "yer": [
+    0.8762,
+    0.59
+   ]
+  },
+  {
+   "id": "mutfak",
+   "ad": "Mutfak",
+   "kat": "zemin-kat",
+   "m2": 16.92,
+   "poligon": [
+    [
+     0.9687,
+     0.0554
+    ],
+    [
+     0.9687,
+     0.4456
+    ],
+    [
+     0.796,
+     0.4456
+    ],
+    [
+     0.796,
+     0.5171
+    ],
+    [
+     0.5296,
+     0.5171
+    ],
+    [
+     0.5296,
+     0.1986
+    ],
+    [
+     0.5148,
+     0.1986
+    ],
+    [
+     0.5148,
+     0.0554
+    ],
+    [
+     0.5493,
+     0.0554
+    ],
+    [
+     0.5493,
+     0.0375
+    ],
+    [
+     0.9243,
+     0.0375
+    ],
+    [
+     0.9243,
+     0.0554
+    ]
+   ],
+   "yer": [
+    0.7039,
+    0.2573
+   ]
+  },
+  {
+   "id": "salon",
+   "ad": "Salon",
+   "kat": "zemin-kat",
+   "m2": 29.91,
+   "poligon": [
+    [
+     0.495,
+     0.9622
+    ],
+    [
+     0.046,
+     0.9622
+    ],
+    [
+     0.046,
+     0.9085
+    ],
+    [
+     0.0312,
+     0.9085
+    ],
+    [
+     0.0312,
+     0.2701
+    ],
+    [
+     0.046,
+     0.2701
+    ],
+    [
+     0.046,
+     0.2165
+    ],
+    [
+     0.5,
+     0.2165
+    ],
+    [
+     0.5,
+     0.5291
+    ],
+    [
+     0.5148,
+     0.5291
+    ],
+    [
+     0.5148,
+     0.8489
+    ],
+    [
+     0.495,
+     0.8489
+    ]
+   ],
+   "yer": [
+    0.273,
+    0.6515
+   ]
+  },
+  {
+   "id": "bodrum/su-deposu",
+   "ad": "Teknik",
+   "kat": "bodrum",
+   "m2": 3.83,
+   "poligon": [
+    [
+     0.9592,
+     0.945
+    ],
+    [
+     0.8506,
+     0.945
+    ],
+    [
+     0.8506,
+     0.5294
+    ],
+    [
+     0.9592,
+     0.5294
+    ]
+   ],
+   "yer": [
+    0.9049,
+    0.8757
+   ]
+  },
+  {
+   "id": "bodrum/hol",
+   "ad": "Hol",
+   "kat": "bodrum",
+   "m2": 4.48,
+   "poligon": [
+    [
+     0.8407,
+     0.6966
+    ],
+    [
+     0.5248,
+     0.6966
+    ],
+    [
+     0.5248,
+     0.5294
+    ],
+    [
+     0.8407,
+     0.5294
+    ]
+   ],
+   "yer": [
+    0.6037,
+    0.613
+   ]
+  },
+  {
+   "id": "bodrum/merdiven",
+   "ad": "Merdiven",
+   "kat": "bodrum",
+   "m2": 6.82,
+   "poligon": [
+    [
+     0.5248,
+     0.951
+    ],
+    [
+     0.5248,
+     0.6966
+    ],
+    [
+     0.8407,
+     0.6966
+    ],
+    [
+     0.8407,
+     0.951
+    ]
+   ],
+   "yer": [
+    0.6301,
+    0.8238
+   ]
+  },
+  {
+   "id": "bodrum/teknik",
+   "ad": "Çamaşır / Serbest Oda",
+   "kat": "bodrum",
+   "m2": 17.05,
+   "poligon": [
+    [
+     0.9592,
+     0.0552
+    ],
+    [
+     0.9592,
+     0.4457
+    ],
+    [
+     0.9542,
+     0.4457
+    ],
+    [
+     0.9542,
+     0.5174
+    ],
+    [
+     0.5297,
+     0.5174
+    ],
+    [
+     0.5297,
+     0.1985
+    ],
+    [
+     0.5248,
+     0.1985
+    ],
+    [
+     0.5248,
+     0.0552
+    ],
+    [
+     0.5494,
+     0.0552
+    ],
+    [
+     0.5494,
+     0.0492
+    ],
+    [
+     0.9246,
+     0.0492
+    ],
+    [
+     0.9246,
+     0.0552
+    ]
+   ],
+   "yer": [
+    0.7239,
+    0.2833
+   ]
+  },
+  {
+   "id": "bodrum/oyun",
+   "ad": "Oyun Salonu",
+   "kat": "bodrum",
+   "m2": 28.46,
+   "poligon": [
+    [
+     0.5001,
+     0.2284
+    ],
+    [
+     0.5001,
+     0.5294
+    ],
+    [
+     0.5149,
+     0.5294
+    ],
+    [
+     0.5149,
+     0.8495
+    ],
+    [
+     0.4951,
+     0.8495
+    ],
+    [
+     0.4951,
+     0.951
+    ],
+    [
+     0.0459,
+     0.951
+    ],
+    [
+     0.0459,
+     0.9092
+    ],
+    [
+     0.041,
+     0.9092
+    ],
+    [
+     0.041,
+     0.2702
+    ],
+    [
+     0.0459,
+     0.2702
+    ],
+    [
+     0.0459,
+     0.2284
+    ]
+   ],
+   "yer": [
+    0.2779,
+    0.6499
+   ]
+  }
+ ],
+ "noktalar": [
+  {
+   "id": "ust/hol-1",
+   "ad": "Hol – oda kapıları",
+   "oda": "ust/hol",
+   "kat": "ust",
+   "konum": [
+    4.2,
+    2.95,
+    5.05
+   ],
+   "komsular": [
+    "ust/hol-2",
+    "ust/giyinme-1",
+    "ust/yatak-1",
+    "ust/banyo-1"
+   ],
+   "plan": {
+    "x": 0.4306,
+    "y": 0.6285
+   },
+   "pano": {
+    "k2": "pano/ust_hol-1-2k.jpg?v=7a67227f"
+   }
+  },
+  {
+   "id": "ust/hol-2",
+   "ad": "Hol – merdiven başı",
+   "oda": "ust/hol",
+   "kat": "ust",
+   "konum": [
+    5.719,
+    2.832,
+    5.05
+   ],
+   "komsular": [
+    "ust/hol-1",
+    "ust/ebeveyn-1",
+    "merdiven-1"
+   ],
+   "plan": {
+    "x": 0.5805,
+    "y": 0.6426
+   },
+   "pano": {
+    "k2": "pano/ust_hol-2-2k.jpg?v=8c40bbaf"
+   }
+  },
+  {
+   "id": "ust/ebeveyn-1",
+   "ad": "Ebeveyn – kapı",
+   "oda": "ust/ebeveyn",
+   "kat": "ust",
+   "konum": [
+    6.75,
+    4.2,
+    5.05
+   ],
+   "komsular": [
+    "ust/hol-2",
+    "ust/ebeveyn-2",
+    "ust/ebeveyn-3",
+    "ust/ebeveyn-4"
+   ],
+   "plan": {
+    "x": 0.6823,
+    "y": 0.4793
+   },
+   "pano": {
+    "k2": "pano/ust_ebeveyn-1-2k.jpg?v=39701dbd"
+   }
+  },
+  {
+   "id": "ust/ebeveyn-2",
+   "ad": "Ebeveyn – yatak ucu",
+   "oda": "ust/ebeveyn",
+   "kat": "ust",
+   "konum": [
+    6.45,
+    5.9,
+    5.05
+   ],
+   "komsular": [
+    "ust/ebeveyn-1",
+    "ust/ebeveyn-3",
+    "ust/hol-2"
+   ],
+   "plan": {
+    "x": 0.6527,
+    "y": 0.2763
+   },
+   "pano": {
+    "k2": "pano/ust_ebeveyn-2-2k.jpg?v=9421ce83"
+   }
+  },
+  {
+   "id": "ust/ebeveyn-3",
+   "ad": "Ebeveyn – balkon kapısı",
+   "oda": "ust/ebeveyn",
+   "kat": "ust",
+   "konum": [
+    8.232,
+    7.423,
+    5.05
+   ],
+   "komsular": [
+    "ust/ebeveyn-1",
+    "ust/ebeveyn-2",
+    "ust/hol-2"
+   ],
+   "plan": {
+    "x": 0.8287,
+    "y": 0.0944
+   },
+   "pano": {
+    "k2": "pano/ust_ebeveyn-3-2k.jpg?v=3a3b6210"
+   }
+  },
+  {
+   "id": "ust/ebeveyn-4",
+   "ad": "Ebeveyn – geçit",
+   "oda": "ust/ebeveyn",
+   "kat": "ust",
+   "konum": [
+    8.55,
+    3.65,
+    5.05
+   ],
+   "komsular": [
+    "ust/ebeveyn-1",
+    "ust/ebeveyn-banyo-1",
+    "ust/hol-2"
+   ],
+   "plan": {
+    "x": 0.8601,
+    "y": 0.5449
+   },
+   "pano": {
+    "k2": "pano/ust_ebeveyn-4-2k.jpg?v=ed44fe68"
+   }
+  },
+  {
+   "id": "ust/ebeveyn-banyo-1",
+   "ad": "Banyo",
+   "oda": "ust/ebeveyn-banyo",
+   "kat": "ust",
+   "konum": [
+    8.55,
+    1.45,
+    5.05
+   ],
+   "komsular": [
+    "ust/ebeveyn-4",
+    "ust/hol-2"
+   ],
+   "plan": {
+    "x": 0.8601,
+    "y": 0.8076
+   },
+   "pano": {
+    "k2": "pano/ust_ebeveyn-banyo-1-2k.jpg?v=5605df72"
+   }
+  },
+  {
+   "id": "ust/banyo-1",
+   "ad": "Banyo",
+   "oda": "ust/banyo",
+   "kat": "ust",
+   "konum": [
+    3.6,
+    1.6,
+    5.05
+   ],
+   "komsular": [
+    "ust/hol-1"
+   ],
+   "plan": {
+    "x": 0.3713,
+    "y": 0.7897
+   },
+   "pano": {
+    "k2": "pano/ust_banyo-1-2k.jpg?v=c4f7066a"
+   }
+  },
+  {
+   "id": "ust/yatak-1",
+   "ad": "Yatak Odası 2 – kapı",
+   "oda": "ust/yatak",
+   "kat": "ust",
+   "konum": [
+    2.6,
+    2.75,
+    5.05
+   ],
+   "komsular": [
+    "ust/hol-1",
+    "ust/yatak-2"
+   ],
+   "plan": {
+    "x": 0.2726,
+    "y": 0.6524
+   },
+   "pano": {
+    "k2": "pano/ust_yatak-1-2k.jpg?v=62ae2088"
+   }
+  },
+  {
+   "id": "ust/yatak-2",
+   "ad": "Yatak Odası 2 – pencere önü",
+   "oda": "ust/yatak",
+   "kat": "ust",
+   "konum": [
+    0.533,
+    1.348,
+    5.05
+   ],
+   "komsular": [
+    "ust/yatak-1",
+    "ust/hol-1"
+   ],
+   "plan": {
+    "x": 0.0685,
+    "y": 0.8198
+   },
+   "pano": {
+    "k2": "pano/ust_yatak-2-2k.jpg?v=e9500ec3"
+   }
+  },
+  {
+   "id": "ust/giyinme-1",
+   "ad": "Yatak Odası – kapı",
+   "oda": "ust/giyinme",
+   "kat": "ust",
+   "konum": [
+    3.4,
+    4.35,
+    5.05
+   ],
+   "komsular": [
+    "ust/hol-1",
+    "ust/giyinme-2"
+   ],
+   "plan": {
+    "x": 0.3516,
+    "y": 0.4613
+   },
+   "pano": {
+    "k2": "pano/ust_giyinme-1-2k.jpg?v=8fe5be80"
+   }
+  },
+  {
+   "id": "ust/giyinme-2",
+   "ad": "Yatak Odası – balkon kapısı",
+   "oda": "ust/giyinme",
+   "kat": "ust",
+   "konum": [
+    2,
+    6.85,
+    5.05
+   ],
+   "komsular": [
+    "ust/giyinme-1",
+    "ust/hol-1"
+   ],
+   "plan": {
+    "x": 0.2134,
+    "y": 0.1628
+   },
+   "pano": {
+    "k2": "pano/ust_giyinme-2-2k.jpg?v=d636182c"
+   }
+  },
+  {
+   "id": "giris-1",
+   "ad": "Giriş – kapı",
+   "oda": "giris",
+   "kat": "zemin-kat",
+   "konum": [
+    8.45,
+    3.0,
+    1.55
+   ],
+   "komsular": [
+    "giris-2",
+    "wc-1",
+    "mutfak-1",
+    "merdiven-1",
+    "bahce-giris-1"
+   ],
+   "plan": {
+    "x": 0.8503,
+    "y": 0.6221
+   },
+   "pano": {
+    "k2": "pano/giris-1-2k.jpg?v=6c433409"
+   }
+  },
+  {
+   "id": "giris-2",
+   "ad": "Giriş – salon kapısı",
+   "oda": "giris",
+   "kat": "zemin-kat",
+   "konum": [
+    5.75,
+    2.95,
+    1.55
+   ],
+   "komsular": [
+    "giris-1",
+    "salon-1",
+    "bodrum/merdiven-1"
+   ],
+   "plan": {
+    "x": 0.5838,
+    "y": 0.6281
+   },
+   "pano": {
+    "k2": "pano/giris-2-2k.jpg?v=90a44c5c"
+   }
+  },
+  {
+   "id": "wc-1",
+   "ad": "Misafir WC",
+   "oda": "wc",
+   "kat": "zemin-kat",
+   "konum": [
+    8.95,
+    1.35,
+    1.55
+   ],
+   "komsular": [
+    "giris-1"
+   ],
+   "plan": {
+    "x": 0.8996,
+    "y": 0.819
+   },
+   "pano": {
+    "k2": "pano/wc-1-2k.jpg?v=9a28b0c5"
+   }
+  },
+  {
+   "id": "mutfak-1",
+   "ad": "Mutfak – giriş",
+   "oda": "mutfak",
+   "kat": "zemin-kat",
+   "konum": [
+    8.5,
+    4.9,
+    1.55
+   ],
+   "komsular": [
+    "giris-1",
+    "mutfak-2",
+    "mutfak-3"
+   ],
+   "plan": {
+    "x": 0.8552,
+    "y": 0.3954
+   },
+   "pano": {
+    "k2": "pano/mutfak-1-2k.jpg?v=4a5b8efe"
+   }
+  },
+  {
+   "id": "mutfak-2",
+   "ad": "Mutfak – bahçe kapısı",
+   "oda": "mutfak",
+   "kat": "zemin-kat",
+   "konum": [
+    7.4,
+    7.3,
+    1.55
+   ],
+   "komsular": [
+    "mutfak-1",
+    "bahce-mutfak-1",
+    "mutfak-3"
+   ],
+   "plan": {
+    "x": 0.7467,
+    "y": 0.1091
+   },
+   "pano": {
+    "k2": "pano/mutfak-2-2k.jpg?v=7ff49dc3"
+   }
+  },
+  {
+   "id": "salon-1",
+   "ad": "Salon – kapı",
+   "oda": "salon",
+   "kat": "zemin-kat",
+   "konum": [
+    4.29,
+    3.183,
+    1.55
+   ],
+   "komsular": [
+    "giris-2",
+    "salon-2",
+    "salon-3",
+    "salon-4"
+   ],
+   "plan": {
+    "x": 0.4398,
+    "y": 0.6003
+   },
+   "pano": {
+    "k2": "pano/salon-1-2k.jpg?v=69bff0cc"
+   },
+   "yon": 0.0
+  },
+  {
+   "id": "salon-2",
+   "ad": "Salon – oturma",
+   "oda": "salon",
+   "kat": "zemin-kat",
+   "konum": [
+    3.35,
+    1.25,
+    1.55
+   ],
+   "komsular": [
+    "salon-1",
+    "salon-3",
+    "salon-4",
+    "giris-2"
+   ],
+   "plan": {
+    "x": 0.347,
+    "y": 0.831
+   },
+   "pano": {
+    "k2": "pano/salon-2-2k.jpg?v=57a58d6b"
+   }
+  },
+  {
+   "id": "salon-3",
+   "ad": "Salon – yemek",
+   "oda": "salon",
+   "kat": "zemin-kat",
+   "konum": [
+    3.765,
+    5.9,
+    1.55
+   ],
+   "komsular": [
+    "salon-1",
+    "salon-2",
+    "salon-4",
+    "bahce-salon-1",
+    "giris-2",
+    "dis-2"
+   ],
+   "plan": {
+    "x": 0.388,
+    "y": 0.2761
+   },
+   "pano": {
+    "k2": "pano/salon-3-2k.jpg?v=9f9b6d11"
+   }
+  },
+  {
+   "id": "salon-4",
+   "ad": "Salon – bahçe kapısı",
+   "oda": "salon",
+   "kat": "zemin-kat",
+   "konum": [
+    0.83,
+    4.288,
+    1.55
+   ],
+   "komsular": [
+    "salon-1",
+    "salon-2",
+    "salon-3",
+    "giris-2",
+    "bahce-salon-1",
+    "dis-2"
+   ],
+   "plan": {
+    "x": 0.0983,
+    "y": 0.4685
+   },
+   "pano": {
+    "k2": "pano/salon-4-2k.jpg?v=3c0e56cf"
+   }
+  },
+  {
+   "id": "merdiven-1",
+   "ad": "Merdiven – ortası",
+   "oda": "merdiven",
+   "kat": "zemin-kat",
+   "konum": [
+    6.75,
+    0.65,
+    3.3
+   ],
+   "komsular": [
+    "giris-1",
+    "ust/hol-2"
+   ],
+   "plan": {
+    "x": 0.6825,
+    "y": 0.9026
+   },
+   "pano": {
+    "k2": "pano/merdiven-1-2k.jpg?v=973c8bd5"
+   }
+  },
+  {
+   "id": "bahce-giris-1",
+   "ad": "Bahçe – giriş önü",
+   "oda": "dis",
+   "kat": "zemin-kat",
+   "konum": [
+    10.55,
+    3.08,
+    1.53
+   ],
+   "komsular": [
+    "giris-1",
+    "bahce-kose-1",
+    "dis-1"
+   ],
+   "plan": {
+    "x": 0.96,
+    "y": 0.6126,
+    "dis": true
+   },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.7324,
+    0.6512
+   ],
+   "pano": {
+    "k2": "pano/bahce-giris-1-2k.jpg?v=ddf7f53c"
+   }
+  },
+  {
+   "id": "bahce-oturma-1",
+   "ad": "Bahçe – oturma terası",
+   "oda": "dis",
+   "kat": "zemin-kat",
+   "konum": [
+    3.3,
+    9.35,
+    1.58
+   ],
+   "komsular": [
+    "bahce-salon-1",
+    "bahce-mutfak-1",
+    "dis-3"
+   ],
+   "plan": {
+    "x": 0.3421,
+    "y": 0.04,
+    "dis": true
+   },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.3405,
+    0.2594
+   ],
+   "pano": {
+    "k2": "pano/bahce-oturma-1-2k.jpg?v=96035102"
+   }
+  },
+  {
+   "id": "bahce-salon-1",
+   "ad": "Bahçe – salon önü",
+   "oda": "dis",
+   "kat": "zemin-kat",
+   "konum": [
+    1.9,
+    7.2,
+    1.58
+   ],
+   "komsular": [
+    "salon-3",
+    "bahce-oturma-1",
+    "dis-3"
+   ],
+   "plan": {
+    "x": 0.2039,
+    "y": 0.121
+   },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.2649,
+    0.3937
+   ],
+   "pano": {
+    "k2": "pano/bahce-salon-1-2k.jpg?v=640520a6"
+   }
+  },
+  {
+   "id": "bahce-mutfak-1",
+   "ad": "Bahçe – mutfak önü",
+   "oda": "dis",
+   "kat": "zemin-kat",
+   "konum": [
+    7.4,
+    9.7,
+    1.51
+   ],
+   "komsular": [
+    "mutfak-2",
+    "bahce-oturma-1",
+    "bahce-kose-1"
+   ],
+   "plan": {
+    "x": 0.7467,
+    "y": 0.04,
+    "dis": true
+   },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.5622,
+    0.2375
+   ],
+   "pano": {
+    "k2": "pano/bahce-mutfak-1-2k.jpg?v=3a67d16f"
+   }
+  },
+  {
+   "id": "bahce-kose-1",
+   "ad": "Bahçe – kuzeydoğu köşe",
+   "oda": "dis",
+   "kat": "zemin-kat",
+   "konum": [
+    10.9,
+    9.5,
+    1.51
+   ],
+   "komsular": [
+    "bahce-giris-1",
+    "bahce-mutfak-1"
+   ],
+   "plan": {
+    "x": 0.96,
+    "y": 0.04,
+    "dis": true
+   },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.7514,
+    0.25
+   ],
+   "pano": {
+    "k2": "pano/bahce-kose-1-2k.jpg?v=107f6ea2"
+   }
+  },
+  {
+   "id": "mutfak-3",
+   "ad": "Mutfak – ada yanı",
+   "oda": "mutfak",
+   "kat": "zemin-kat",
+   "konum": [
+    6.314,
+    5.056,
+    1.55
+   ],
+   "komsular": [
+    "mutfak-1",
+    "mutfak-2",
+    "bahce-mutfak-1",
+    "giris-1"
+   ],
+   "plan": {
+    "x": 0.6395,
+    "y": 0.3768
+   },
+   "pano": {
+    "k2": "pano/mutfak-3-2k.jpg?v=36958342"
+   }
+  },
+  {
+   "id": "dis-1",
+   "ad": "Bahçe – otopark girişi",
+   "oda": "dis",
+   "kat": "zemin-kat",
+   "konum": [
+    12.358,
+    -0.981,
+    1.53
+   ],
+   "komsular": [
+    "bahce-kose-1",
+    "bahce-giris-1"
+   ],
+   "plan": {
+    "x": 0.96,
+    "y": 0.96,
+    "dis": true
+   },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.8302,
+    0.9051
+   ],
+   "pano": {
+    "k2": "pano/dis-1-2k.jpg?v=c23144dd"
+   }
+  },
+  {
+   "id": "dis-2",
+   "ad": "Bahçe – salon batısı",
+   "oda": "dis",
+   "kat": "zemin-kat",
+   "konum": [
+    -1.055,
+    4.77,
+    1.58
+   ],
+   "komsular": [
+    "salon-4",
+    "bahce-salon-1",
+    "salon-3",
+    "dis-3"
+   ],
+   "plan": {
+    "x": 0.04,
+    "y": 0.4109,
+    "dis": true
+   },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.1051,
+    0.5456
+   ],
+   "pano": {
+    "k2": "pano/dis-2-2k.jpg?v=fb6ad0e9"
+   }
+  },
+  {
+   "id": "dis-3",
+   "ad": "Bahçe – teras batı ucu",
+   "oda": "dis",
+   "kat": "zemin-kat",
+   "konum": [
+    0.2,
+    8,
+    1.58
+   ],
+   "komsular": [
+    "dis-2",
+    "bahce-salon-1",
+    "bahce-oturma-1"
+   ],
+   "plan": {
+    "x": 0.04,
+    "y": 0.04
+   },
+   "bolge": {
+    "ad": "Bahçe"
+   },
+   "bahce": [
+    0.173,
+    0.3438
+   ],
+   "pano": {
+    "k2": "pano/dis-3-2k.jpg?v=aadd3ac9"
+   }
+  },
+  {
+   "id": "bodrum/hol-1",
+   "ad": "Hol",
+   "oda": "bodrum/hol",
+   "kat": "bodrum",
+   "konum": [
+    6.75,
+    3.1,
+    -1.95
+   ],
+   "komsular": [
+    "bodrum/oyun-1",
+    "bodrum/teknik-1",
+    "bodrum/su-deposu-1",
+    "bodrum/merdiven-1"
+   ],
+   "plan": {
+    "x": 0.6827,
+    "y": 0.6106
+   },
+   "pano": {
+    "k2": "pano/bodrum_hol-1-2k.jpg?v=1c0bf070"
+   }
+  },
+  {
+   "id": "bodrum/oyun-1",
+   "ad": "Oyun salonu – giriş",
+   "oda": "bodrum/oyun",
+   "kat": "bodrum",
+   "konum": [
+    4.5,
+    3.15,
+    -1.95
+   ],
+   "komsular": [
+    "bodrum/hol-1",
+    "bodrum/oyun-2",
+    "bodrum/oyun-3",
+    "bodrum/oyun-4"
+   ],
+   "plan": {
+    "x": 0.4606,
+    "y": 0.6046
+   },
+   "pano": {
+    "k2": "pano/bodrum_oyun-1-2k.jpg?v=441da882"
+   }
+  },
+  {
+   "id": "bodrum/oyun-2",
+   "ad": "Oyun salonu – masa tenisi",
+   "oda": "bodrum/oyun",
+   "kat": "bodrum",
+   "konum": [
+    2.6,
+    5.8,
+    -1.95
+   ],
+   "komsular": [
+    "bodrum/oyun-1",
+    "bodrum/oyun-3",
+    "bodrum/hol-1"
+   ],
+   "plan": {
+    "x": 0.273,
+    "y": 0.2881
+   },
+   "pano": {
+    "k2": "pano/bodrum_oyun-2-2k.jpg?v=b032a60a"
+   }
+  },
+  {
+   "id": "bodrum/oyun-3",
+   "ad": "Oyun salonu – masalar arası",
+   "oda": "bodrum/oyun",
+   "kat": "bodrum",
+   "konum": [
+    0.75,
+    3.15,
+    -1.95
+   ],
+   "komsular": [
+    "bodrum/oyun-1",
+    "bodrum/oyun-2",
+    "bodrum/oyun-4",
+    "bodrum/hol-1"
+   ],
+   "plan": {
+    "x": 0.0904,
+    "y": 0.6046
+   },
+   "pano": {
+    "k2": "pano/bodrum_oyun-3-2k.jpg?v=fd44b19e"
+   }
+  },
+  {
+   "id": "bodrum/oyun-4",
+   "ad": "Oyun salonu – bilardo",
+   "oda": "bodrum/oyun",
+   "kat": "bodrum",
+   "konum": [
+    2.6,
+    0.7,
+    -1.95
+   ],
+   "komsular": [
+    "bodrum/oyun-1",
+    "bodrum/oyun-3",
+    "bodrum/hol-1"
+   ],
+   "plan": {
+    "x": 0.273,
+    "y": 0.8972
+   },
+   "pano": {
+    "k2": "pano/bodrum_oyun-4-2k.jpg?v=0a38d6de"
+   }
+  },
+  {
+   "id": "bodrum/teknik-1",
+   "ad": "Çamaşır / Serbest Oda",
+   "oda": "bodrum/teknik",
+   "kat": "bodrum",
+   "konum": [
+    7.3,
+    5.6,
+    -1.95
+   ],
+   "komsular": [
+    "bodrum/hol-1"
+   ],
+   "plan": {
+    "x": 0.737,
+    "y": 0.312
+   },
+   "pano": {
+    "k2": "pano/bodrum_teknik-1-2k.jpg?v=d6479f23"
+   }
+  },
+  {
+   "id": "bodrum/su-deposu-1",
+   "ad": "Teknik",
+   "oda": "bodrum/su-deposu",
+   "kat": "bodrum",
+   "konum": [
+    8.75,
+    3.3,
+    -1.95
+   ],
+   "komsular": [
+    "bodrum/hol-1"
+   ],
+   "plan": {
+    "x": 0.8802,
+    "y": 0.5867
+   },
+   "pano": {
+    "k2": "pano/bodrum_su-deposu-1-2k.jpg?v=6dd22a81"
+   }
+  },
+  {
+   "id": "bodrum/merdiven-1",
+   "ad": "Merdiven – ortası",
+   "oda": "bodrum/merdiven",
+   "kat": "bodrum",
+   "konum": [
+    6.75,
+    0.7,
+    -0.2
+   ],
+   "komsular": [
+    "bodrum/hol-1",
+    "giris-2"
+   ],
+   "plan": {
+    "x": 0.6827,
+    "y": 0.8972
+   },
+   "pano": {
+    "k2": "pano/bodrum_merdiven-1-2k.jpg?v=6a4ae6f3"
+   }
+  }
+ ]
+}
